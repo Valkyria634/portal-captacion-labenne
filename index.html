@@ -1,3 +1,4 @@
+<!-- Landing Page - Captación de Clientes B2B -->
 <!DOCTYPE html>
 
 <html class="light" lang="es"><head>
@@ -336,6 +337,1914 @@
                 header.classList.remove('shadow-sm');
                 header.classList.replace('bg-white', 'bg-surface');
             }
+        });
+    </script>
+</body></html>
+
+<!-- Página de Agradecimiento - Catálogo Digital -->
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gracias - Mauricio Labenne</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#ffdada",
+                    "background": "#fbf9f4",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-high": "#eae8e3",
+                    "tertiary-container": "#2e2e30",
+                    "outline-variant": "#dbc0c1",
+                    "on-tertiary-fixed-variant": "#474649",
+                    "on-primary-container": "#e1767e",
+                    "on-secondary-container": "#79562e",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#554243",
+                    "on-secondary-fixed-variant": "#60401a",
+                    "surface": "#fbf9f4",
+                    "on-secondary-fixed": "#2b1700",
+                    "surface-variant": "#e4e2dd",
+                    "surface-container": "#f0eee9",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#dbdad5",
+                    "tertiary": "#19191b",
+                    "error": "#ba1a1a",
+                    "surface-container-low": "#f5f3ee",
+                    "secondary-fixed": "#ffddba",
+                    "inverse-on-surface": "#f2f1ec",
+                    "on-primary-fixed-variant": "#7e2933",
+                    "on-tertiary-fixed": "#1b1b1d",
+                    "secondary-fixed-dim": "#ecbe8d",
+                    "primary-container": "#5d101d",
+                    "on-primary-fixed": "#40000d",
+                    "secondary-container": "#fecf9c",
+                    "inverse-surface": "#30312e",
+                    "outline": "#887272",
+                    "inverse-primary": "#ffb2b6",
+                    "surface-container-highest": "#e4e2dd",
+                    "tertiary-fixed": "#e4e2e4",
+                    "surface-bright": "#fbf9f4",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#ffb2b6",
+                    "on-secondary": "#ffffff",
+                    "primary": "#3d000c",
+                    "on-tertiary-container": "#979597",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#c8c6c8",
+                    "on-surface": "#1b1c19",
+                    "surface-tint": "#9c4049",
+                    "secondary": "#7a572f",
+                    "on-background": "#1b1c19"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "unit": "8px",
+                    "stack-md": "24px",
+                    "stack-lg": "48px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "stack-sm": "12px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Libre Caslon Text"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "display-lg": ["Libre Caslon Text"],
+                    "button": ["Hanken Grotesk"],
+                    "label-caps": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Libre Caslon Text"],
+                    "headline-md": ["Libre Caslon Text"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbf9f4;
+        }
+        .fade-in {
+            animation: fadeIn 1.2s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed selection:text-primary">
+<!-- TopAppBar -->
+<header class="bg-surface docked full-width top-0 z-50 border-b border-outline/10">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-primary tracking-tight">
+                Mauricio Labenne
+            </div>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Vinos</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Bodegas</a>
+<a class="bg-primary text-on-primary px-6 py-2 font-button text-button hover:opacity-90 transition-all" href="#">Contacto</a>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="min-h-[819px] flex flex-col items-center justify-center px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+<!-- Success Animation / Icon -->
+<div class="fade-in mb-stack-md flex justify-center">
+<div class="w-20 h-20 rounded-full bg-primary-fixed/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'wght' 200;">check_circle</span>
+</div>
+</div>
+<!-- Central Confirmation Message -->
+<div class="fade-in text-center max-w-2xl" style="animation-delay: 0.2s;">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-stack-sm">
+                ¡Gracias por tu interés!
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed mb-stack-lg">
+                Hemos recibido tus datos correctamente. Un asesor se pondrá en contacto contigo en las próximas 24-48 horas para coordinar tu asesoramiento personalizado y el envío de muestras.
+            </p>
+</div>
+<!-- Interactive Cards / Actions -->
+<div class="fade-in grid grid-cols-1 md:grid-cols-2 gap-gutter w-full max-w-4xl" style="animation-delay: 0.4s;">
+<!-- Primary Action Card -->
+<div class="bg-surface-container-lowest border border-outline/10 p-stack-md flex flex-col items-start hover:shadow-xl transition-shadow duration-500">
+<span class="material-symbols-outlined text-secondary mb-4">download_for_offline</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Nuestro Catálogo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Explora nuestra selección curada de bodegas boutique y vinos premium argentinos.</p>
+<a class="w-full bg-primary-container text-on-primary font-button text-button py-4 px-6 flex justify-between items-center group transition-all" href="#">
+                    Descargar Catálogo Digital (PDF)
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- Secondary Info Card -->
+<div class="bg-surface-container-low/50 border border-outline/10 p-stack-md flex flex-col items-start">
+<span class="material-symbols-outlined text-secondary mb-4">auto_awesome</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Próximos Pasos</h3>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface-variant mb-6">
+<li class="flex gap-2 items-start"><span class="text-primary mt-1 material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">fiber_manual_record</span> Revisión técnica de tu perfil comercial.</li>
+<li class="flex gap-2 items-start"><span class="text-primary mt-1 material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">fiber_manual_record</span> Propuesta de maridaje de marcas para tu zona.</li>
+</ul>
+<div class="mt-auto flex gap-4 w-full">
+<a class="flex-1 text-center font-button text-button text-primary border border-primary/20 py-3 hover:bg-primary-fixed/20 transition-colors" href="#">Ver Bodegas</a>
+</div>
+</div>
+</div>
+<!-- Back Link -->
+<div class="fade-in mt-stack-lg" style="animation-delay: 0.6s;">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary flex items-center gap-2 group" href="/">
+<span class="material-symbols-outlined text-sm group-hover:-translate-x-1 transition-transform">arrow_back</span>
+                VOLVER AL INICIO
+            </a>
+</div>
+<!-- Decorative Visual Anchor -->
+<div class="fade-in mt-stack-lg opacity-40 max-w-xs" style="animation-delay: 0.8s;">
+<img alt="Fine Viticulture Detail" class="w-full grayscale brightness-110 sepia-[0.2]" data-alt="A close-up, high-art photography of a wine label textured with fine linen paper. The lighting is soft and golden, highlighting the elegant typography and the heritage feel of the brand. The composition is minimalist and professional, reflecting the high-end viticulture commercial representation of Mauricio Labenne." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUzaWWyka2G4AYS0GzUaS80OPYqmuvLvzxNGrzWSECWWxf8z9xC6JuzfKIk2g7b8rE9xmHzPUtJSxJo3B0WvxSTgtDToVYFcBLMucbRc6rOc-_jGQ40-FrImsmG3jcxeFGV3j_FWJl15chEMGMhSmtBH6LqwRJkmKP8_AL8pY-m-bGOl4c8nyvVJY6x0Qkss4ppB9BfWgaD8_u1zIcC9cltvWxSYPnuUYv2v3Bhr1I73spwMUhQt-e2oOvUzODOlr4b3ev1odwTnNl"/>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low full-width border-t border-outline/10 mt-stack-lg">
+<div class="flex flex-col md:flex-row justify-between items-center gap-stack-md py-stack-lg px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-headline-sm text-headline-sm text-primary">Mauricio Labenne</div>
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">© 2024 Mauricio Labenne Representaciones Comerciales. Excelencia en Viticultura Argentina.</p>
+</div>
+<div class="flex gap-stack-md">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:underline decoration-secondary" href="#">Aviso Legal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:underline decoration-secondary" href="#">Privacidad</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:underline decoration-secondary" href="#">Condiciones</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:underline decoration-secondary" href="#">Contacto</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for the CTA button
+        const cta = document.querySelector('.bg-primary-container');
+        if(cta) {
+            cta.addEventListener('mousedown', () => {
+                cta.classList.add('scale-[0.98]', 'opacity-90');
+            });
+            window.addEventListener('mouseup', () => {
+                cta.classList.remove('scale-[0.98]', 'opacity-90');
+            });
+        }
+    </script>
+</body></html>
+
+<!-- Landing Page - Integración n8n Webhook -->
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Mauricio Labenne | Representaciones Comerciales de Vinos Argentinos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#eae8e3",
+                      "surface-bright": "#fbf9f4",
+                      "tertiary-fixed-dim": "#c8c6c8",
+                      "primary-fixed-dim": "#ffb2b6",
+                      "on-primary-fixed-variant": "#7e2933",
+                      "on-tertiary-fixed": "#1b1b1d",
+                      "secondary-fixed-dim": "#ecbe8d",
+                      "error": "#ba1a1a",
+                      "secondary": "#7a572f",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed": "#ffdada",
+                      "surface-dim": "#dbdad5",
+                      "surface-variant": "#e4e2dd",
+                      "on-tertiary-fixed-variant": "#474649",
+                      "tertiary-fixed": "#e4e2e4",
+                      "on-primary-container": "#e1767e",
+                      "on-tertiary": "#ffffff",
+                      "on-surface-variant": "#554243",
+                      "secondary-fixed": "#ffddba",
+                      "on-primary-fixed": "#40000d",
+                      "on-surface": "#1b1c19",
+                      "outline-variant": "#dbc0c1",
+                      "on-secondary-container": "#79562e",
+                      "inverse-primary": "#ffb2b6",
+                      "primary": "#3d000c",
+                      "surface": "#fbf9f4",
+                      "on-secondary-fixed": "#2b1700",
+                      "tertiary": "#19191b",
+                      "secondary-container": "#fecf9c",
+                      "surface-container": "#f0eee9",
+                      "background": "#fbf9f4",
+                      "tertiary-container": "#2e2e30",
+                      "on-error-container": "#93000a",
+                      "on-primary": "#ffffff",
+                      "inverse-surface": "#30312e",
+                      "error-container": "#ffdad6",
+                      "on-background": "#1b1c19",
+                      "primary-container": "#5d101d",
+                      "inverse-on-surface": "#f2f1ec",
+                      "on-secondary-fixed-variant": "#60401a",
+                      "surface-container-highest": "#e4e2dd",
+                      "surface-container-low": "#f5f3ee",
+                      "on-secondary": "#ffffff",
+                      "outline": "#887272",
+                      "on-error": "#ffffff",
+                      "on-tertiary-container": "#979597",
+                      "surface-tint": "#9c4049"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "stack-sm": "12px",
+                      "unit": "8px",
+                      "container-max": "1280px",
+                      "margin-desktop": "64px",
+                      "stack-md": "24px",
+                      "stack-lg": "48px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Hanken Grotesk"],
+                      "button": ["Hanken Grotesk"],
+                      "body-md": ["Hanken Grotesk"],
+                      "display-lg-mobile": ["Libre Caslon Text"],
+                      "display-lg": ["Libre Caslon Text"],
+                      "label-caps": ["Hanken Grotesk"],
+                      "headline-sm": ["Libre Caslon Text"],
+                      "headline-md": ["Libre Caslon Text"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(251, 249, 244, 0.95) 30%, rgba(251, 249, 244, 0.4) 100%);
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-bottom-color: #3d000c !important;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 z-50 bg-surface dark:bg-surface-container-lowest border-b border-outline/10 dark:border-outline-variant/20 sticky">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight">
+                Mauricio Labenne
+            </div>
+<nav class="hidden md:flex items-center gap-stack-md">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Vinos</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Bodegas</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="#contacto">Contacto</a>
+</nav>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Vino Argentino de Autor" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjTc_z9gFrIwxfBeIUt4E14-4ML7_VXQiZd-Ebx3sfkbXmk186awBVqTwj0mebt1VAmo5a2rlKraKnK1GL4Mv2u-RzznrmnA6NiEB8NqFo0f7d5oeXg0EbxNZFGPk88CvB3HjMQW76RVtMXjL7o0I1RgyRfmSZlvMH3hmlbfs1E6bv_kNTcfaZH6J1glG06klUE4QJsuBZN88keUNQJjhHwYdCTzlPWLQHuTegB71ZCrjROjFGEWYWfOyMSHgB2OVMsonJ5wspInA5">
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-2">
+<div class="flex flex-col gap-stack-md">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest">EXCLUSIVIDAD &amp; SERVICIO</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary max-w-xl">
+                        Vinos Argentinos de Autor para Tu Negocio. Sin Mínimos Imposibles.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Representamos bodegas seleccionadas de 6 Denominaciones de Origen. Te ayudamos a construir una carta de vinos que diferencia tu negocio y fideliza a tus clientes.
+                    </p>
+<div class="pt-stack-sm">
+<a class="inline-flex items-center justify-center px-10 py-4 bg-primary text-on-primary font-button text-button rounded-lg hover:bg-primary-container transition-all hover:shadow-xl active:scale-95" href="#contacto">
+                            Solicita tu catálogo + muestra gratuita
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Value Proposition -->
+<section class="py-stack-lg bg-surface-container-low">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Column 1 -->
+<div class="bg-surface p-8 border border-outline/10 flex flex-col gap-stack-sm hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">verified</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Selección Premium</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Bodegas boutique con puntuaciones de expertos reconocidos en el sector. Curamos cada etiqueta para asegurar calidad y rotación en tu cava.
+                        </p>
+</div>
+<!-- Column 2 -->
+<div class="bg-surface p-8 border border-outline/10 flex flex-col gap-stack-sm hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">local_shipping</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Flexibilidad Total</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Pedidos desde 1 caja. Sin stocks obligatorios. Entrega en 48-72 h para que tu capital no quede inmovilizado en el almacén.
+                        </p>
+</div>
+<!-- Column 3 -->
+<div class="bg-surface p-8 border border-outline/10 flex flex-col gap-stack-sm hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">person_pin_circle</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Acompañamiento Real</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Tu agente te asesora en carta, maridajes y formación para tu equipo. No somos solo distribuidores, somos tus socios estratégicos.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Lead Capture Form -->
+<section class="py-stack-lg bg-surface" id="contacto">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-stack-lg">
+<div class="lg:col-span-2 flex flex-col gap-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary">Impulsa tu carta de vinos hoy</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                            Completa el formulario y activa tu flujo de asesoramiento personalizado. Estamos listos para elevar la experiencia enológica de tu establecimiento.
+                        </p>
+<div class="mt-stack-md p-6 bg-surface-container-high rounded-xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">contact_support</span>
+<div>
+<p class="font-label-caps text-label-caps text-secondary">¿NECESITAS AYUDA INMEDIATA?</p>
+<p class="font-body-md text-body-md font-bold text-primary">+54 11 1234-5678</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3">
+<form action="https://vinos.app.n8n.cloud/webhook-test/leads-vinos" class="grid grid-cols-1 md:grid-cols-2 gap-stack-md bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-outline/5" method="POST">
+<!-- Name -->
+<div class="md:col-span-2 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Nombre completo y empresa</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="nombre_empresa" placeholder="Ej. Javier Pérez - Restaurante Del Vino" type="text">
+</div>
+<!-- Business Type -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Tipo de negocio</label>
+<select class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="tipo_negocio">
+<option value="Restaurante">Restaurante</option>
+<option value="Vinoteca">Vinoteca</option>
+<option value="Hotel">Hotel</option>
+<option value="Importador">Importador</option>
+<option value="Supermercado">Supermercado</option>
+<option value="Otro">Otro</option>
+</select>
+</div>
+<!-- City -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Ciudad y código postal</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="ciudad" placeholder="Ciudad, CP" type="text">
+</div>
+<!-- Current List -->
+<div class="md:col-span-2 flex flex-col gap-4 mt-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">¿Tienes actualmente carta de vinos?</label>
+<div class="flex flex-wrap gap-stack-md">
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-primary focus:ring-primary border-outline/30" name="tiene_carta" type="radio" value="si">
+<span class="font-body-md">Sí</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-primary focus:ring-primary border-outline/30" name="tiene_carta" type="radio" value="no">
+<span class="font-body-md">No</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-primary focus:ring-primary border-outline/30" name="tiene_carta" type="radio" value="construccion">
+<span class="font-body-md">En construcción</span>
+</label>
+</div>
+</div>
+<!-- References Count -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Referencias de vino aprox.</label>
+<select class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="referencias_vino">
+<option value="&lt;10">&lt;10</option>
+<option value="10-30">10-30</option>
+<option value="30-80">30-80</option>
+<option value="+80">+80</option>
+</select>
+</div>
+<!-- Priority -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Prioridad al elegir proveedor</label>
+<select class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="prioridad_proveedor">
+<option value="Precio">Precio</option>
+<option value="Exclusividad">Exclusividad</option>
+<option value="Servicio">Servicio</option>
+<option value="Formación">Formación</option>
+<option value="Imagen">Imagen</option>
+</select>
+</div>
+<!-- Contact Info -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Email de contacto</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="email" placeholder="ejemplo@empresa.com" type="email">
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Teléfono (opcional)</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="telefono" placeholder="+54..." type="tel">
+</div>
+<!-- Message -->
+<div class="md:col-span-2 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Mensaje libre</label>
+<textarea class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0 resize-none" name="mensaje_libre" placeholder="Cuéntanos un poco más sobre tus necesidades..." rows="3"></textarea>
+</div>
+<div class="md:col-span-2 pt-stack-sm">
+<button class="w-full py-4 bg-primary text-on-primary font-button text-button rounded-lg hover:bg-primary-container transition-all shadow-md hover:shadow-xl" type="submit">
+                                    Enviar solicitud y recibir catálogo
+                                </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="full-width bg-surface-container-low dark:bg-surface-dim border-t border-outline/10 dark:border-outline-variant/20 mt-stack-lg">
+<div class="flex flex-col md:flex-row justify-between items-center gap-stack-md py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed-dim">
+                Mauricio Labenne
+            </div>
+<div class="flex flex-wrap justify-center gap-stack-md">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Aviso Legal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Privacidad</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Condiciones</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Contacto</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant text-center md:text-right opacity-60">
+                © 2024 Mauricio Labenne Representaciones Comerciales. Excelencia en Viticultura Argentina.
+            </p>
+</div>
+</footer>
+<script>
+        // Micro-interaction for form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            // No preventDefault here to allow actual POST submission to webhook,
+            // or use fetch if you want to stay on page. 
+            // Keeping simple for now as per instructions to integrate webhook.
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = 'Enviando...';
+        });
+
+        // Sticky header background shift on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-sm');
+                header.classList.replace('bg-surface', 'bg-white');
+            } else {
+                header.classList.remove('shadow-sm');
+                header.classList.replace('bg-white', 'bg-surface');
+            }
+        });
+    </script>
+
+
+</body></html>
+
+<!-- Landing Page - Webhook n8n Producción -->
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mauricio Labenne | Representaciones Comerciales de Vinos Argentinos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#eae8e3",
+                      "surface-bright": "#fbf9f4",
+                      "tertiary-fixed-dim": "#c8c6c8",
+                      "primary-fixed-dim": "#ffb2b6",
+                      "on-primary-fixed-variant": "#7e2933",
+                      "on-tertiary-fixed": "#1b1b1d",
+                      "secondary-fixed-dim": "#ecbe8d",
+                      "error": "#ba1a1a",
+                      "secondary": "#7a572f",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed": "#ffdada",
+                      "surface-dim": "#dbdad5",
+                      "surface-variant": "#e4e2dd",
+                      "on-tertiary-fixed-variant": "#474649",
+                      "tertiary-fixed": "#e4e2e4",
+                      "on-primary-container": "#e1767e",
+                      "on-tertiary": "#ffffff",
+                      "on-surface-variant": "#554243",
+                      "secondary-fixed": "#ffddba",
+                      "on-primary-fixed": "#40000d",
+                      "on-surface": "#1b1c19",
+                      "outline-variant": "#dbc0c1",
+                      "on-secondary-container": "#79562e",
+                      "inverse-primary": "#ffb2b6",
+                      "primary": "#3d000c",
+                      "surface": "#fbf9f4",
+                      "on-secondary-fixed": "#2b1700",
+                      "tertiary": "#19191b",
+                      "secondary-container": "#fecf9c",
+                      "surface-container": "#f0eee9",
+                      "background": "#fbf9f4",
+                      "tertiary-container": "#2e2e30",
+                      "on-error-container": "#93000a",
+                      "on-primary": "#ffffff",
+                      "inverse-surface": "#30312e",
+                      "error-container": "#ffdad6",
+                      "on-background": "#1b1c19",
+                      "primary-container": "#5d101d",
+                      "inverse-on-surface": "#f2f1ec",
+                      "on-secondary-fixed-variant": "#60401a",
+                      "surface-container-highest": "#e4e2dd",
+                      "surface-container-low": "#f5f3ee",
+                      "on-secondary": "#ffffff",
+                      "outline": "#887272",
+                      "on-error": "#ffffff",
+                      "on-tertiary-container": "#979597",
+                      "surface-tint": "#9c4049"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "stack-sm": "12px",
+                      "unit": "8px",
+                      "container-max": "1280px",
+                      "margin-desktop": "64px",
+                      "stack-md": "24px",
+                      "stack-lg": "48px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Hanken Grotesk"],
+                      "button": ["Hanken Grotesk"],
+                      "body-md": ["Hanken Grotesk"],
+                      "display-lg-mobile": ["Libre Caslon Text"],
+                      "display-lg": ["Libre Caslon Text"],
+                      "label-caps": ["Hanken Grotesk"],
+                      "headline-sm": ["Libre Caslon Text"],
+                      "headline-md": ["Libre Caslon Text"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(251, 249, 244, 0.95) 30%, rgba(251, 249, 244, 0.4) 100%);
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-bottom-color: #3d000c !important;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 z-50 bg-surface dark:bg-surface-container-lowest border-b border-outline/10 dark:border-outline-variant/20 sticky">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight">
+                Mauricio Labenne
+            </div>
+<nav class="hidden md:flex items-center gap-stack-md">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Vinos</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Bodegas</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="#contacto">Contacto</a>
+</nav>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Vino Argentino de Autor" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjTc_z9gFrIwxfBeIUt4E14-4ML7_VXQiZd-Ebx3sfkbXmk186awBVqTwj0mebt1VAmo5a2rlKraKnK1GL4Mv2u-RzznrmnA6NiEB8NqFo0f7d5oeXg0EbxNZFGPk88CvB3HjMQW76RVtMXjL7o0I1RgyRfmSZlvMH3hmlbfs1E6bv_kNTcfaZH6J1glG06klUE4QJsuBZN88keUNQJjhHwYdCTzlPWLQHuTegB71ZCrjROjFGEWYWfOyMSHgB2OVMsonJ5wspInA5"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-2">
+<div class="flex flex-col gap-stack-md">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest">EXCLUSIVIDAD &amp; SERVICIO</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary max-w-xl">
+                        Vinos Argentinos de Autor para Tu Negocio. Sin Mínimos Imposibles.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Representamos bodegas seleccionadas de 6 Denominaciones de Origen. Te ayudamos a construir una carta de vinos que diferencia tu negocio y fideliza a tus clientes.
+                    </p>
+<div class="pt-stack-sm">
+<a class="inline-flex items-center justify-center px-10 py-4 bg-primary text-on-primary font-button text-button rounded-lg hover:bg-primary-container transition-all hover:shadow-xl active:scale-95" href="#contacto">
+                            Solicita tu catálogo + muestra gratuita
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Value Proposition -->
+<section class="py-stack-lg bg-surface-container-low">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Column 1 -->
+<div class="bg-surface p-8 border border-outline/10 flex flex-col gap-stack-sm hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">verified</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Selección Premium</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Bodegas boutique con puntuaciones de expertos reconocidos en el sector. Curamos cada etiqueta para asegurar calidad y rotación en tu cava.
+                        </p>
+</div>
+<!-- Column 2 -->
+<div class="bg-surface p-8 border border-outline/10 flex flex-col gap-stack-sm hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">local_shipping</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Flexibilidad Total</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Pedidos desde 1 caja. Sin stocks obligatorios. Entrega en 48-72 h para que tu capital no quede inmovilizado en el almacén.
+                        </p>
+</div>
+<!-- Column 3 -->
+<div class="bg-surface p-8 border border-outline/10 flex flex-col gap-stack-sm hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">person_pin_circle</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Acompañamiento Real</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Tu agente te asesora en carta, maridajes y formación para tu equipo. No somos solo distribuidores, somos tus socios estratégicos.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Lead Capture Form -->
+<section class="py-stack-lg bg-surface" id="contacto">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-stack-lg">
+<div class="lg:col-span-2 flex flex-col gap-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary">Impulsa tu carta de vinos hoy</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                            Completa el formulario y activa tu flujo de asesoramiento personalizado. Estamos listos para elevar la experiencia enológica de tu establecimiento.
+                        </p>
+<div class="mt-stack-md p-6 bg-surface-container-high rounded-xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">contact_support</span>
+<div>
+<p class="font-label-caps text-label-caps text-secondary">¿NECESITAS AYUDA INMEDIATA?</p>
+<p class="font-body-md text-body-md font-bold text-primary">+54 11 1234-5678</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3">
+<form action="https://vinos.app.n8n.cloud/webhook/leads-vinos" class="grid grid-cols-1 md:grid-cols-2 gap-stack-md bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-outline/5" id="leadForm" method="POST">
+<!-- Name -->
+<div class="md:col-span-2 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Nombre completo y empresa</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="nombre_empresa" placeholder="Ej. Javier Pérez - Restaurante Del Vino" required="" type="text"/>
+</div>
+<!-- Business Type -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Tipo de negocio</label>
+<select class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="tipo_negocio">
+<option value="Restaurante">Restaurante</option>
+<option value="Vinoteca">Vinoteca</option>
+<option value="Hotel">Hotel</option>
+<option value="Importador">Importador</option>
+<option value="Supermercado">Supermercado</option>
+<option value="Otro">Otro</option>
+</select>
+</div>
+<!-- City -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Ciudad y código postal</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="ciudad" placeholder="Ciudad, CP" required="" type="text"/>
+</div>
+<!-- Current List -->
+<div class="md:col-span-2 flex flex-col gap-4 mt-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">¿Tienes actualmente carta de vinos?</label>
+<div class="flex flex-wrap gap-stack-md">
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-primary focus:ring-primary border-outline/30" name="tiene_carta" type="radio" value="si"/>
+<span class="font-body-md">Sí</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-primary focus:ring-primary border-outline/30" name="tiene_carta" type="radio" value="no"/>
+<span class="font-body-md">No</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-primary focus:ring-primary border-outline/30" name="tiene_carta" type="radio" value="construccion"/>
+<span class="font-body-md">En construcción</span>
+</label>
+</div>
+</div>
+<!-- References Count -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Referencias de vino aprox.</label>
+<select class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="referencias_vino">
+<option value="&lt;10">&lt;10</option>
+<option value="10-30">10-30</option>
+<option value="30-80">30-80</option>
+<option value="+80">+80</option>
+</select>
+</div>
+<!-- Priority -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Prioridad al elegir proveedor</label>
+<select class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="prioridad_proveedor">
+<option value="Precio">Precio</option>
+<option value="Exclusividad">Exclusividad</option>
+<option value="Servicio">Servicio</option>
+<option value="Formación">Formación</option>
+<option value="Imagen">Imagen</option>
+</select>
+</div>
+<!-- Contact Info -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Email de contacto</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="email" placeholder="ejemplo@empresa.com" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Teléfono (opcional)</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="telefono" placeholder="+54..." type="tel"/>
+</div>
+<!-- Message -->
+<div class="md:col-span-2 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Mensaje libre</label>
+<textarea class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0 resize-none" name="mensaje_libre" placeholder="Cuéntanos un poco más sobre tus necesidades..." rows="3"></textarea>
+</div>
+<div class="md:col-span-2 pt-stack-sm">
+<button class="w-full py-4 bg-primary text-on-primary font-button text-button rounded-lg hover:bg-primary-container transition-all shadow-md hover:shadow-xl" id="submitBtn" type="submit">
+                                    Enviar solicitud y recibir catálogo
+                                </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="full-width bg-surface-container-low dark:bg-surface-dim border-t border-outline/10 dark:border-outline-variant/20 mt-stack-lg">
+<div class="flex flex-col md:flex-row justify-between items-center gap-stack-md py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed-dim">
+                Mauricio Labenne
+            </div>
+<div class="flex flex-wrap justify-center gap-stack-md">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Aviso Legal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Privacidad</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Condiciones</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Contacto</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant text-center md:text-right opacity-60">
+                © 2024 Mauricio Labenne Representaciones Comerciales. Excelencia en Viticultura Argentina.
+            </p>
+</div>
+</footer>
+<script>
+        // Form Submission with n8n Integration (JSON format)
+        const form = document.getElementById('leadForm');
+        const submitBtn = document.getElementById('submitBtn');
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const originalText = submitBtn.innerHTML;
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span class="flex items-center justify-center gap-2">Enviando...</span>';
+
+            const formData = new FormData(form);
+            const data = {};
+            formData.forEach((value, key) => {
+                data[key] = value;
+            });
+
+            try {
+                const response = await fetch('https://vinos.app.n8n.cloud/webhook/leads-vinos', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(data),
+                });
+
+                if (response.ok) {
+                    // Success handling: Redirect to Thank You Page ({{DATA:SCREEN:SCREEN_2}})
+                    window.location.href = '{{DATA:SCREEN:SCREEN_2}}';
+                } else {
+                    throw new Error('Network response was not ok.');
+                }
+            } catch (error) {
+                console.error('Submission error:', error);
+                alert('Hubo un error al enviar su solicitud. Por favor, intente nuevamente o contáctenos directamente.');
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalText;
+            }
+        });
+
+        // Sticky header background shift on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-sm');
+                header.classList.replace('bg-surface', 'bg-white');
+            } else {
+                header.classList.remove('shadow-sm');
+                header.classList.replace('bg-white', 'bg-surface');
+            }
+        });
+    </script>
+</body></html>
+
+<!-- Nuestras Bodegas - Selección Boutique Argetina -->
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;family=Libre+Caslon+Text:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#eae8e3",
+                    "surface-bright": "#fbf9f4",
+                    "tertiary-fixed-dim": "#c8c6c8",
+                    "primary-fixed-dim": "#ffb2b6",
+                    "on-primary-fixed-variant": "#7e2933",
+                    "secondary-fixed-dim": "#ecbe8d",
+                    "on-tertiary-fixed": "#1b1b1d",
+                    "error": "#ba1a1a",
+                    "secondary": "#7a572f",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#ffdada",
+                    "surface-dim": "#dbdad5",
+                    "tertiary-fixed": "#e4e2e4",
+                    "surface-variant": "#e4e2dd",
+                    "on-tertiary-fixed-variant": "#474649",
+                    "on-primary-container": "#e1767e",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#554243",
+                    "secondary-fixed": "#ffddba",
+                    "on-primary-fixed": "#40000d",
+                    "on-surface": "#1b1c19",
+                    "outline-variant": "#dbc0c1",
+                    "on-secondary-container": "#79562e",
+                    "inverse-primary": "#ffb2b6",
+                    "surface": "#fbf9f4",
+                    "primary": "#3d000c",
+                    "on-secondary-fixed": "#2b1700",
+                    "tertiary": "#19191b",
+                    "surface-container": "#f0eee9",
+                    "secondary-container": "#fecf9c",
+                    "background": "#fbf9f4",
+                    "tertiary-container": "#2e2e30",
+                    "on-error-container": "#93000a",
+                    "on-primary": "#ffffff",
+                    "on-background": "#1b1c19",
+                    "inverse-surface": "#30312e",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#5d101d",
+                    "on-secondary-fixed-variant": "#60401a",
+                    "inverse-on-surface": "#f2f1ec",
+                    "surface-container-highest": "#e4e2dd",
+                    "surface-container-low": "#f5f3ee",
+                    "outline": "#887272",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#979597",
+                    "surface-tint": "#9c4049"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "unit": "8px",
+                    "stack-sm": "12px",
+                    "container-max": "1280px",
+                    "margin-desktop": "64px",
+                    "stack-md": "24px",
+                    "stack-lg": "48px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Hanken Grotesk"],
+                    "headline-sm": ["Libre Caslon Text"],
+                    "headline-md": ["Libre Caslon Text"],
+                    "button": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "display-lg": ["Libre Caslon Text"],
+                    "display-lg-mobile": ["Libre Caslon Text"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .text-label-caps { text-transform: uppercase; } /* Adding only where appropriate based on branding */
+        body { -webkit-font-smoothing: antialiased; }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-secondary-container/30">
+<!-- TopAppBar Component -->
+<header class="bg-surface dark:bg-surface-container-lowest border-b border-outline/10 dark:border-outline-variant/20 docked full-width top-0 z-50 sticky transition-all duration-300 shadow-sm">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight" href="#">Mauricio Labenne</a>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors hover:text-secondary dark:hover:text-secondary-fixed transition-all duration-300" href="#">Vinos</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 hover:text-secondary dark:hover:text-secondary-fixed transition-all duration-300" href="#">Bodegas</a>
+<a class="font-button text-button bg-primary text-on-primary px-5 py-2 hover:opacity-90 active:scale-[0.99] transition-all" href="#">Contacto</a>
+</nav>
+<button class="md:hidden p-2 text-on-surface-variant">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="min-h-screen">
+<!-- Hero Section -->
+<section class="relative pt-stack-lg pb-stack-lg md:pt-32 md:pb-40 overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-surface-container-low -z-10 transition-all"></div>
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="max-w-2xl">
+<span class="font-label-caps text-label-caps text-secondary mb-4 block">Excelencia y Terroir</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-stack-md leading-tight">Representación de Bodegas con Alma.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed max-w-lg">
+                        Nuestra selección abarca las 6 Denominaciones de Origen de Argentina, priorizando bodegas boutique que equilibran el legado familiar con la innovación técnica. Cada productor en nuestro portafolio es un testimonio de la diversidad geográfica argentina.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Wineries Grid -->
+<section class="max-w-container-max mx-auto px-margin-desktop pb-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter gap-y-stack-lg">
+<!-- Winery Card 1 -->
+<div class="group flex flex-col gap-stack-sm">
+<div class="aspect-[4/3] overflow-hidden bg-surface-container-high relative">
+<img alt="Bodega Valle de Uco" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A cinematic, wide-angle photograph of a modernist winery building constructed from natural stone and glass, nestled at the foot of the snow-capped Andes mountains in Valle de Uco, Mendoza. The lighting is the golden hour of sunset, casting long, elegant shadows across manicured vineyards in the foreground. The overall aesthetic is high-end, architectural, and serene, using a color palette of warm earth tones, deep greens, and soft sunset oranges." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuoUFny4qR_vS_nVdqnhRvo9nloxcr-bLaqUP3npN8DZo5m4A3gRzolnrT7Clxxk4P3KBNqeOXdK3TOr__pVTkQY_gLbyJphZyYpB_m09k7Fm8pf-Zkwn3uQG-hGe-lOxXqzBARMuzCoqPBwY2tYO5GFhLjFP6jQB4dnWvM5jTtPOMT2p2FyfEK8AN-BAQW6PIsnh_sYc18YVaSWWtfwJGrfoNemGJpwMYkRGzrL03HTL7X8kfuwHpfS2m06h43B2Tf-xpAqa6mpbj"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 border border-outline/10">
+<span class="font-label-caps text-label-caps text-primary">Valle de Uco</span>
+</div>
+</div>
+<div class="pt-stack-sm flex flex-col gap-3">
+<div class="flex justify-between items-end">
+<h2 class="font-headline-md text-headline-md text-primary">Altos de Gualtallary</h2>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+                            Especialistas en Malbec de altura extrema. Su filosofía se centra en la mínima intervención para expresar el carácter mineral del suelo calcáreo.
+                        </p>
+<a class="font-button text-button text-primary border-b border-primary w-fit pb-1 hover:text-secondary hover:border-secondary transition-all flex items-center gap-2" href="#">
+                            Ver sus Vinos <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Winery Card 2 -->
+<div class="group flex flex-col gap-stack-sm md:mt-24">
+<div class="aspect-[4/3] overflow-hidden bg-surface-container-high relative">
+<img alt="Bodega Cafayate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="An atmospheric photograph of a colonial-style winery courtyard in Cafayate, Salta, featuring white-washed adobe walls and dark wood beams. Vibrant red flowers spill over balconies against a clear, deep blue sky. The lighting is bright and high-contrast, typical of high-altitude northern Argentina. The style is editorial and traditional, highlighting architectural heritage and high-end artisanal craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF3obb3ceTTVTXx3ELMvnyf-fUZQRt2vyo043JmWvInrm-GZiAQuwO-a9P_Ivf9sG3BWNCsOAkeHrAcJ2HhXFJvyXxeg_9r8Lox9qePWqx4w-jp1c_Tob2g1oGmzBEflMMWJRPal6vwc-NrV_R-DAvxtZia3N7cJBD8vI_bZhLM8mNh9_H935JASvWADtcVxUObnin86H5tgl11qhH77BYifEpUkgvRSwgazW-0PHsEzXRn4xUvqD-FkKsCyxpbanEq1926v0xKWuJ"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 border border-outline/10">
+<span class="font-label-caps text-label-caps text-primary">Salta (Norte)</span>
+</div>
+</div>
+<div class="pt-stack-sm flex flex-col gap-3">
+<div class="flex justify-between items-end">
+<h2 class="font-headline-md text-headline-md text-primary">Norte Eterno</h2>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+                            Torrontés de viñedos centenarios a 2000 msnm. Una bodega familiar que preserva los métodos de vinificación tradicionales del norte argentino.
+                        </p>
+<a class="font-button text-button text-primary border-b border-primary w-fit pb-1 hover:text-secondary hover:border-secondary transition-all flex items-center gap-2" href="#">
+                            Ver sus Vinos <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Winery Card 3 -->
+<div class="group flex flex-col gap-stack-sm">
+<div class="aspect-[4/3] overflow-hidden bg-surface-container-high relative">
+<img alt="Bodega Patagonia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A moody and dramatic landscape shot of a vineyard in Neuquén, Patagonia, during the crisp autumn season. Rows of vines show golden and amber leaves under a vast, overcast sky with distant, dark mountains. The lighting is soft and diffused, creating a cold yet inviting atmosphere. The visual style is minimal and professional, emphasizing the rugged beauty of the southern terroir and the resilience of the vines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5Yuev_lqPiVvEYYZLlxtvAs6_DrCaxPpcHXsNVRPdgm6pfTynckGO-LMK7YRWedwMw5PJ3t0JJ4YaD3D8wG4X1ffNlC-MX-mu_XucLH-sZ7fVuqNO1aEf0pUlXh_esSACG8e6BM0PLN3CjGv--1EUdGsMbCwAoUFBki0GqfWHjhAZOB2vhJ37vQ0ez4ptYjHPi78F1W9zGhzhkTXMyDeBQPLSzT1gsZwZ9pAC6hQ6Blet5J2URaNFbMGKkJZZlFpEax7vunCEJaEq"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 border border-outline/10">
+<span class="font-label-caps text-label-caps text-primary">Neuquén (Patagonia)</span>
+</div>
+</div>
+<div class="pt-stack-sm flex flex-col gap-3">
+<div class="flex justify-between items-end">
+<h2 class="font-headline-md text-headline-md text-primary">Vientos del Sur</h2>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+                            Pinot Noir de clima frío. La elegancia y la acidez natural definen los vinos de esta bodega pionera en las estepas patagónicas.
+                        </p>
+<a class="font-button text-button text-primary border-b border-primary w-fit pb-1 hover:text-secondary hover:border-secondary transition-all flex items-center gap-2" href="#">
+                            Ver sus Vinos <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Winery Card 4 -->
+<div class="group flex flex-col gap-stack-sm md:mt-24">
+<div class="aspect-[4/3] overflow-hidden bg-surface-container-high relative">
+<img alt="Bodega San Juan" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up architectural detail of a contemporary winery cellar in San Juan, Argentina, showing polished concrete surfaces and high-quality oak barrels neatly arranged. Soft, directional light highlights the textures of the wood and the smooth floor. The environment is impeccably clean and professional, representing industrial excellence and modern commercial scale while maintaining a premium, boutique feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdlDUCk0X5kujwTFbUxZ099noKWhspuDSqy0dB5bQTAUUC9fuc8eE3jJoJwL0AvY7tt0Gfx3AabhBAyMLKPdtouR0L91s4tg28pSN4xGifkNSSGDz3KYz8bFK4s2zTSuUTXDn0KJsg7u_66HjKMyRjhoBItvMx8zxOFq7x9s3TrZtCi_3mPTdJXyKjaLTmYtMdLt8_kn9e4k03qgpnFe0pIqw8QE49KjnShngFgDXZBpdkRqAoOyHcaJGioYeo3lteDZvuMxsTeuzV"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 border border-outline/10">
+<span class="font-label-caps text-label-caps text-primary">Pedernal</span>
+</div>
+</div>
+<div class="pt-stack-sm flex flex-col gap-3">
+<div class="flex justify-between items-end">
+<h2 class="font-headline-md text-headline-md text-primary">Piedra &amp; Sol</h2>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+                            Syrah de clase mundial cultivado en valles de altura. Su enfoque se basa en la potencia controlada y el respeto por el ciclo natural de la vid.
+                        </p>
+<a class="font-button text-button text-primary border-b border-primary w-fit pb-1 hover:text-secondary hover:border-secondary transition-all flex items-center gap-2" href="#">
+                            Ver sus Vinos <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Criteria Section (Editorial Layout) -->
+<section class="bg-surface-container-low py-stack-lg border-y border-outline/5">
+<div class="max-w-container-max mx-auto px-margin-desktop grid md:grid-cols-12 gap-gutter">
+<div class="md:col-span-5">
+<h3 class="font-headline-md text-headline-md text-primary mb-6">Criterio de Selección</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        No buscamos volumen, buscamos identidad. Mauricio Labenne selecciona personalmente cada bodega bajo tres pilares fundamentales que garantizan el éxito comercial y el prestigio de marca.
+                    </p>
+</div>
+<div class="md:col-start-7 md:col-span-6 space-y-stack-md">
+<div class="flex gap-stack-sm border-b border-outline/10 pb-stack-sm">
+<span class="font-display-lg text-primary/20">01</span>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary mb-2">Respeto al Terroir</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">La expresión honesta del clima y el suelo sobre cualquier tendencia de mercado.</p>
+</div>
+</div>
+<div class="flex gap-stack-sm border-b border-outline/10 pb-stack-sm">
+<span class="font-display-lg text-primary/20">02</span>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary mb-2">Escala Humana</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Proyectos donde la familia o el enólogo principal están presentes en cada etapa.</p>
+</div>
+</div>
+<div class="flex gap-stack-sm">
+<span class="font-display-lg text-primary/20">03</span>
+<div>
+<h4 class="font-label-caps text-label-caps text-primary mb-2">Visión Comercial</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Capacidad logística y estándares de calidad para competir en los mercados más exigentes.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-stack-lg bg-surface flex flex-col items-center text-center">
+<div class="max-w-2xl px-margin-mobile">
+<h2 class="font-headline-md text-headline-md text-primary mb-6">¿Desea formar parte de nuestro portafolio?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">
+                    Estamos en constante búsqueda de proyectos con personalidad única para representar en los principales centros comerciales de Argentina.
+                </p>
+<button class="font-button text-button bg-primary text-on-primary px-8 py-4 uppercase tracking-widest hover:opacity-90 active:scale-[0.98] transition-all">
+                    Solicitar Auditoría
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-surface-container-low dark:bg-surface-dim border-t border-outline/10 dark:border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-center gap-stack-md py-stack-lg px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col gap-2 items-center md:items-start">
+<span class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed-dim">Mauricio Labenne</span>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant">© 2024 Mauricio Labenne Representaciones Comerciales. Excelencia en Viticultura Argentina.</p>
+</div>
+<nav class="flex gap-gutter">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Aviso Legal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Privacidad</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Condiciones</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Contacto</a>
+</nav>
+</div>
+</footer>
+<script>
+        // Simple scroll interaction for header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('py-2', 'bg-white/95', 'backdrop-blur-md');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.remove('py-2', 'bg-white/95', 'backdrop-blur-md');
+                header.classList.add('py-4');
+            }
+        });
+
+        // Hover effects for cards
+        const cards = document.querySelectorAll('.group');
+        cards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                // Subtle interaction logic if needed
+            });
+        });
+    </script>
+</body></html>
+
+<!-- Landing Page - Conexión n8n Finalizada -->
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mauricio Labenne | Representaciones Comerciales de Vinos Argentinos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#eae8e3",
+                      "surface-bright": "#fbf9f4",
+                      "tertiary-fixed-dim": "#c8c6c8",
+                      "primary-fixed-dim": "#ffb2b6",
+                      "on-primary-fixed-variant": "#7e2933",
+                      "on-tertiary-fixed": "#1b1b1d",
+                      "secondary-fixed-dim": "#ecbe8d",
+                      "error": "#ba1a1a",
+                      "secondary": "#7a572f",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed": "#ffdada",
+                      "surface-dim": "#dbdad5",
+                      "surface-variant": "#e4e2dd",
+                      "on-tertiary-fixed-variant": "#474649",
+                      "tertiary-fixed": "#e4e2e4",
+                      "on-primary-container": "#e1767e",
+                      "on-tertiary": "#ffffff",
+                      "on-surface-variant": "#554243",
+                      "secondary-fixed": "#ffddba",
+                      "on-primary-fixed": "#40000d",
+                      "on-surface": "#1b1c19",
+                      "outline-variant": "#dbc0c1",
+                      "on-secondary-container": "#79562e",
+                      "inverse-primary": "#ffb2b6",
+                      "primary": "#3d000c",
+                      "surface": "#fbf9f4",
+                      "on-secondary-fixed": "#2b1700",
+                      "tertiary": "#19191b",
+                      "secondary-container": "#fecf9c",
+                      "surface-container": "#f0eee9",
+                      "background": "#fbf9f4",
+                      "tertiary-container": "#2e2e30",
+                      "on-error-container": "#93000a",
+                      "on-primary": "#ffffff",
+                      "inverse-surface": "#30312e",
+                      "error-container": "#ffdad6",
+                      "on-background": "#1b1c19",
+                      "primary-container": "#5d101d",
+                      "inverse-on-surface": "#f2f1ec",
+                      "on-secondary-fixed-variant": "#60401a",
+                      "surface-container-highest": "#e4e2dd",
+                      "surface-container-low": "#f5f3ee",
+                      "on-secondary": "#ffffff",
+                      "outline": "#887272",
+                      "on-error": "#ffffff",
+                      "on-tertiary-container": "#979597",
+                      "surface-tint": "#9c4049"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "stack-sm": "12px",
+                      "unit": "8px",
+                      "container-max": "1280px",
+                      "margin-desktop": "64px",
+                      "stack-md": "24px",
+                      "stack-lg": "48px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Hanken Grotesk"],
+                      "button": ["Hanken Grotesk"],
+                      "body-md": ["Hanken Grotesk"],
+                      "display-lg-mobile": ["Libre Caslon Text"],
+                      "display-lg": ["Libre Caslon Text"],
+                      "label-caps": ["Hanken Grotesk"],
+                      "headline-sm": ["Libre Caslon Text"],
+                      "headline-md": ["Libre Caslon Text"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(251, 249, 244, 0.95) 30%, rgba(251, 249, 244, 0.4) 100%);
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-bottom-color: #3d000c !important;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 z-50 bg-surface dark:bg-surface-container-lowest border-b border-outline/10 dark:border-outline-variant/20 sticky">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight">
+                Mauricio Labenne
+            </div>
+<nav class="hidden md:flex items-center gap-stack-md">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Vinos</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary transition-colors" href="#">Bodegas</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="#contacto">Contacto</a>
+</nav>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Vino Argentino de Autor" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjTc_z9gFrIwxfBeIUt4E14-4ML7_VXQiZd-Ebx3sfkbXmk186awBVqTwj0mebt1VAmo5a2rlKraKnK1GL4Mv2u-RzznrmnA6NiEB8NqFo0f7d5oeXg0EbxNZFGPk88CvB3HjMQW76RVtMXjL7o0I1RgyRfmSZlvMH3hmlbfs1E6bv_kNTcfaZH6J1glG06klUE4QJsuBZN88keUNQJjhHwYdCTzlPWLQHuTegB71ZCrjROjFGEWYWfOyMSHgB2OVMsonJ5wspInA5"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-2">
+<div class="flex flex-col gap-stack-md">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest">EXCLUSIVIDAD &amp; SERVICIO</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary max-w-xl">
+                        Vinos Argentinos de Autor para Tu Negocio. Sin Mínimos Imposibles.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Representamos bodegas seleccionadas de 6 Denominaciones de Origen. Te ayudamos a construir una carta de vinos que diferencia tu negocio y fideliza a tus clientes.
+                    </p>
+<div class="pt-stack-sm">
+<a class="inline-flex items-center justify-center px-10 py-4 bg-primary text-on-primary font-button text-button rounded-lg hover:bg-primary-container transition-all hover:shadow-xl active:scale-95" href="#contacto">
+                            Solicita tu catálogo + muestra gratuita
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Value Proposition -->
+<section class="py-stack-lg bg-surface-container-low">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Column 1 -->
+<div class="bg-surface p-8 border border-outline/10 flex flex-col gap-stack-sm hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">verified</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Selección Premium</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Bodegas boutique con puntuaciones de expertos reconocidos en el sector. Curamos cada etiqueta para asegurar calidad y rotación en tu cava.
+                        </p>
+</div>
+<!-- Column 2 -->
+<div class="bg-surface p-8 border border-outline/10 flex flex-col gap-stack-sm hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">local_shipping</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Flexibilidad Total</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Pedidos desde 1 caja. Sin stocks obligatorios. Entrega en 48-72 h para que tu capital no quede inmovilizado en el almacén.
+                        </p>
+</div>
+<!-- Column 3 -->
+<div class="bg-surface p-8 border border-outline/10 flex flex-col gap-stack-sm hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">person_pin_circle</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Acompañamiento Real</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            Tu agente te asesora en carta, maridajes y formación para tu equipo. No somos solo distribuidores, somos tus socios estratégicos.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Lead Capture Form -->
+<section class="py-stack-lg bg-surface" id="contacto">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-stack-lg">
+<div class="lg:col-span-2 flex flex-col gap-stack-md">
+<h2 class="font-headline-md text-headline-md text-primary">Impulsa tu carta de vinos hoy</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                            Completa el formulario y activa tu flujo de asesoramiento personalizado. Estamos listos para elevar la experiencia enológica de tu establecimiento.
+                        </p>
+<div class="mt-stack-md p-6 bg-surface-container-high rounded-xl flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-3xl">contact_support</span>
+<div>
+<p class="font-label-caps text-label-caps text-secondary">¿NECESITAS AYUDA INMEDIATA?</p>
+<p class="font-body-md text-body-md font-bold text-primary">+54 11 1234-5678</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3">
+<form action="https://vinos.app.n8n.cloud/webhook-test/leads-vinos" class="grid grid-cols-1 md:grid-cols-2 gap-stack-md bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-outline/5" id="leadForm" method="POST">
+<!-- Name -->
+<div class="md:col-span-2 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Nombre completo y empresa</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="nombre_empresa" placeholder="Ej. Javier Pérez - Restaurante Del Vino" required="" type="text"/>
+</div>
+<!-- Business Type -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Tipo de negocio</label>
+<select class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="tipo_negocio">
+<option value="Restaurante">Restaurante</option>
+<option value="Vinoteca">Vinoteca</option>
+<option value="Hotel">Hotel</option>
+<option value="Importador">Importador</option>
+<option value="Supermercado">Supermercado</option>
+<option value="Otro">Otro</option>
+</select>
+</div>
+<!-- City -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Ciudad y código postal</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="ciudad" placeholder="Ciudad, CP" required="" type="text"/>
+</div>
+<!-- Current List -->
+<div class="md:col-span-2 flex flex-col gap-4 mt-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">¿Tienes actualmente carta de vinos?</label>
+<div class="flex flex-wrap gap-stack-md">
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-primary focus:ring-primary border-outline/30" name="tiene_carta" type="radio" value="si"/>
+<span class="font-body-md">Sí</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-primary focus:ring-primary border-outline/30" name="tiene_carta" type="radio" value="no"/>
+<span class="font-body-md">No</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="text-primary focus:ring-primary border-outline/30" name="tiene_carta" type="radio" value="construccion"/>
+<span class="font-body-md">En construcción</span>
+</label>
+</div>
+</div>
+<!-- References Count -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Referencias de vino aprox.</label>
+<select class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="referencias_vino">
+<option value="&lt;10">&lt;10</option>
+<option value="10-30">10-30</option>
+<option value="30-80">30-80</option>
+<option value="+80">+80</option>
+</select>
+</div>
+<!-- Priority -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Prioridad al elegir proveedor</label>
+<select class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="prioridad_proveedor">
+<option value="Precio">Precio</option>
+<option value="Exclusividad">Exclusividad</option>
+<option value="Servicio">Servicio</option>
+<option value="Formación">Formación</option>
+<option value="Imagen">Imagen</option>
+</select>
+</div>
+<!-- Contact Info -->
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Email de contacto</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="email" placeholder="ejemplo@empresa.com" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Teléfono (opcional)</label>
+<input class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0" name="telefono" placeholder="+54..." type="tel"/>
+</div>
+<!-- Message -->
+<div class="md:col-span-2 flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant">Mensaje libre</label>
+<textarea class="bg-transparent border-t-0 border-l-0 border-r-0 border-b border-outline/30 py-2 font-body-md focus:ring-0 resize-none" name="mensaje_libre" placeholder="Cuéntanos un poco más sobre tus necesidades..." rows="3"></textarea>
+</div>
+<div class="md:col-span-2 pt-stack-sm">
+<button class="w-full py-4 bg-primary text-on-primary font-button text-button rounded-lg hover:bg-primary-container transition-all shadow-md hover:shadow-xl" id="submitBtn" type="submit">
+                                    Enviar solicitud y recibir catálogo
+                                </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="full-width bg-surface-container-low dark:bg-surface-dim border-t border-outline/10 dark:border-outline-variant/20 mt-stack-lg">
+<div class="flex flex-col md:flex-row justify-between items-center gap-stack-md py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm text-primary dark:text-primary-fixed-dim">
+                Mauricio Labenne
+            </div>
+<div class="flex flex-wrap justify-center gap-stack-md">
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Aviso Legal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Privacidad</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Condiciones</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:underline decoration-secondary transition-all" href="#">Contacto</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface dark:text-on-surface-variant text-center md:text-right opacity-60">
+                © 2024 Mauricio Labenne Representaciones Comerciales. Excelencia en Viticultura Argentina.
+            </p>
+</div>
+</footer>
+<script>
+        // Form Submission with n8n Integration (JSON format)
+        const form = document.getElementById('leadForm');
+        const submitBtn = document.getElementById('submitBtn');
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const originalText = submitBtn.innerHTML;
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<span class="flex items-center justify-center gap-2">Enviando...</span>';
+
+            const formData = new FormData(form);
+            const data = {};
+            formData.forEach((value, key) => {
+                data[key] = value;
+            });
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(data),
+                });
+
+                if (response.ok) {
+                    // Success handling: Redirect to Thank You Page ({{DATA:SCREEN:SCREEN_2}})
+                    window.location.href = '{{DATA:SCREEN:SCREEN_2}}';
+                } else {
+                    throw new Error('Network response was not ok.');
+                }
+            } catch (error) {
+                console.error('Submission error:', error);
+                alert('Hubo un error al enviar su solicitud. Por favor, intente nuevamente o contáctenos directamente.');
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalText;
+            }
+        });
+
+        // Sticky header background shift on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-sm');
+                header.classList.replace('bg-surface', 'bg-white');
+            } else {
+                header.classList.remove('shadow-sm');
+                header.classList.replace('bg-white', 'bg-surface');
+            }
+        });
+    </script>
+</body></html>
+
+<!-- Catálogo de Vinos Interactivos - Mauricio Labenne -->
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#eae8e3",
+                    "surface-bright": "#fbf9f4",
+                    "tertiary-fixed-dim": "#c8c6c8",
+                    "primary-fixed-dim": "#ffb2b6",
+                    "on-primary-fixed-variant": "#7e2933",
+                    "secondary-fixed-dim": "#ecbe8d",
+                    "on-tertiary-fixed": "#1b1b1d",
+                    "error": "#ba1a1a",
+                    "secondary": "#7a572f",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#ffdada",
+                    "surface-dim": "#dbdad5",
+                    "tertiary-fixed": "#e4e2e4",
+                    "surface-variant": "#e4e2dd",
+                    "on-tertiary-fixed-variant": "#474649",
+                    "on-primary-container": "#e1767e",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#554243",
+                    "secondary-fixed": "#ffddba",
+                    "on-primary-fixed": "#40000d",
+                    "on-surface": "#1b1c19",
+                    "outline-variant": "#dbc0c1",
+                    "on-secondary-container": "#79562e",
+                    "inverse-primary": "#ffb2b6",
+                    "surface": "#fbf9f4",
+                    "primary": "#3d000c",
+                    "on-secondary-fixed": "#2b1700",
+                    "tertiary": "#19191b",
+                    "surface-container": "#f0eee9",
+                    "secondary-container": "#fecf9c",
+                    "background": "#fbf9f4",
+                    "tertiary-container": "#2e2e30",
+                    "on-error-container": "#93000a",
+                    "on-primary": "#ffffff",
+                    "on-background": "#1b1c19",
+                    "inverse-surface": "#30312e",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#5d101d",
+                    "on-secondary-fixed-variant": "#60401a",
+                    "inverse-on-surface": "#f2f1ec",
+                    "surface-container-highest": "#e4e2dd",
+                    "surface-container-low": "#f5f3ee",
+                    "outline": "#887272",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#979597",
+                    "surface-tint": "#9c4049"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "unit": "8px",
+                    "stack-sm": "12px",
+                    "container-max": "1280px",
+                    "margin-desktop": "64px",
+                    "stack-md": "24px",
+                    "stack-lg": "48px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Hanken Grotesk"],
+                    "headline-sm": ["Libre Caslon Text"],
+                    "headline-md": ["Libre Caslon Text"],
+                    "button": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "display-lg": ["Libre Caslon Text"],
+                    "display-lg-mobile": ["Libre Caslon Text"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "button": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .wine-card:hover .wine-image {
+            transform: scale(1.05);
+        }
+        .vintage-overlay {
+            background: linear-gradient(to top, rgba(61, 0, 12, 0.05), transparent);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-surface docked full-width top-0 z-50 border-b border-outline/10">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md text-primary tracking-tight" href="#">Mauricio Labenne</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="#">Vinos</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Bodegas</a>
+<a class="font-label-caps text-label-caps px-4 py-2 bg-primary text-on-primary hover:opacity-80 transition-all" href="#">Contacto</a>
+</nav>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero & Filter Section -->
+<section class="relative pt-stack-lg pb-stack-md px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-stack-lg">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">Catálogo de Selección</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Una curaduría exclusiva de los terruños más prestigiosos de Argentina, seleccionados por su carácter, historia y excelencia enológica.</p>
+</div>
+<!-- Interactive Filter Bar -->
+<div class="bg-surface-container-low p-6 rounded-lg border border-outline/5 grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-stack-sm items-end">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant block">Varietal</label>
+<select class="w-full bg-white border-outline/20 rounded-DEFAULT py-2 px-3 font-body-md focus:ring-1 focus:ring-primary focus:border-primary outline-none">
+<option>Todos los varietales</option>
+<option>Malbec</option>
+<option>Cabernet Sauvignon</option>
+<option>Chardonnay</option>
+<option>Torrontés</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant block">Región / DO</label>
+<select class="w-full bg-white border-outline/20 rounded-DEFAULT py-2 px-3 font-body-md focus:ring-1 focus:ring-primary focus:border-primary outline-none">
+<option>Todas las regiones</option>
+<option>Valle de Uco</option>
+<option>Luján de Cuyo</option>
+<option>Cafayate</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant block">Bodega</label>
+<select class="w-full bg-white border-outline/20 rounded-DEFAULT py-2 px-3 font-body-md focus:ring-1 focus:ring-primary focus:border-primary outline-none">
+<option>Todas las bodegas</option>
+<option>Bodega El Esteco</option>
+<option>Catena Zapata</option>
+<option>Zuccardi</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant block">Precio</label>
+<select class="w-full bg-white border-outline/20 rounded-DEFAULT py-2 px-3 font-body-md focus:ring-1 focus:ring-primary focus:border-primary outline-none">
+<option>Cualquier rango</option>
+<option>Premium ($$$)</option>
+<option>Ultra-Premium ($$$$)</option>
+<option>Icono ($$$$$)</option>
+</select>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary text-on-primary py-2 px-4 font-button text-button hover:opacity-90 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="search">search</span> Buscar
+                    </button>
+</div>
+</div>
+</section>
+<!-- Wine Grid -->
+<section class="px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<article class="wine-card group bg-surface border border-outline/10 overflow-hidden transition-all duration-500 hover:shadow-[0_12px_32px_rgba(44,44,46,0.04)]">
+<div class="relative h-[450px] overflow-hidden bg-surface-container-high flex items-center justify-center p-8">
+<img class="wine-image h-full object-contain transition-transform duration-700 ease-out" data-alt="A studio portrait of a high-end Malbec wine bottle with a textured ivory label, set against a warm, neutral background with soft rim lighting. The composition is minimalist and elegant, reflecting a professional viticulture aesthetic with rich burgundy accents and clean shadows. The atmosphere is sophisticated and evokes premium quality and artisanal craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoDlN80ek7wZAHVaTo8iQCKiyhch4oqbykSIR5af8CX8g93KZtpHXWi82ENYnScxpI31OKvJSCnKC3ThdiLSPMv4XqPD5HmGIv6E5K3bx5SCQ-LCj4EJ9VK_fJRWVjoODc60nUJqC0SvRx1JBSrZLdlEAzEmxhaMC8oeEoINc0XgTF-H28VcF9FBwlZCX4ybHU0SPO_R52YxZHdTUwfuBsqx07EO_J9faaquV_47fcOcNLyk65BweGNUFPtj3NlPMhvSqMnJn1EUdv"/>
+<div class="absolute top-4 left-4 flex flex-col gap-2">
+<span class="bg-secondary/10 text-secondary px-3 py-1 font-label-caps text-label-caps border border-secondary/20 backdrop-blur-sm">94 PTS</span>
+<span class="bg-primary text-on-primary px-3 py-1 font-label-caps text-label-caps">PREMIUM</span>
+</div>
+</div>
+<div class="p-6">
+<p class="font-label-caps text-label-caps text-secondary mb-1">VALLE DE UCO, MENDOZA</p>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Reserva Malbec 2019</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Bodega del Desierto • Malbec</p>
+<div class="flex items-center justify-between gap-4">
+<button class="flex-1 border border-primary text-primary py-2 px-4 font-button text-button hover:bg-primary hover:text-on-primary transition-all">Ver Detalles</button>
+<button class="p-2 text-primary hover:bg-primary/5 transition-colors" title="Request Sample">
+<span class="material-symbols-outlined" data-icon="experiment">experiment</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="wine-card group bg-surface border border-outline/10 overflow-hidden transition-all duration-500 hover:shadow-[0_12px_32px_rgba(44,44,46,0.04)]">
+<div class="relative h-[450px] overflow-hidden bg-surface-container-high flex items-center justify-center p-8">
+<img class="wine-image h-full object-contain transition-transform duration-700 ease-out" data-alt="Close-up of a sophisticated red wine bottle featuring a gold-foiled label and elegant typography. The lighting is dramatic yet soft, highlighting the glass curves and the deep garnet color of the wine. The background is a blurred cellar environment with warm wood tones, maintaining a professional and high-end commercial look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEC629d8M9EKz3ydBC2aFBVp9Arv3sD5a-pR0ISI6v1c7JfToN-Ro2ngNtfI1K1F0pYkUNDnuzqNqdw35iAajGco0I4uSp3fvzdL1H_yyTaWN0WRXGawlxkQ65Z8dMzaMgzcqN1O5HE1dKcCHSvocrm-rYoWX9DNZe9Ke_LK7pjKHQ-sLCZ3BZSc7K4fsLFHH6rWkuO00TUwKSIUl76qVOXofbog_o1lHSdp1YExhs-qbNQLeutC4D3zGMK4xVemRxZNr2htCoYrGe"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary/10 text-secondary px-3 py-1 font-label-caps text-label-caps border border-secondary/20 backdrop-blur-sm">92 PTS</span>
+</div>
+</div>
+<div class="p-6">
+<p class="font-label-caps text-label-caps text-secondary mb-1">LUJÁN DE CUYO</p>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Gran Corte Cabernet</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Altos Las Hormigas • Blend</p>
+<div class="flex items-center justify-between gap-4">
+<button class="flex-1 border border-primary text-primary py-2 px-4 font-button text-button hover:bg-primary hover:text-on-primary transition-all">Ver Detalles</button>
+<button class="p-2 text-primary hover:bg-primary/5 transition-colors" title="Request Sample">
+<span class="material-symbols-outlined" data-icon="experiment">experiment</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="wine-card group bg-surface border border-outline/10 overflow-hidden transition-all duration-500 hover:shadow-[0_12px_32px_rgba(44,44,46,0.04)]">
+<div class="relative h-[450px] overflow-hidden bg-surface-container-high flex items-center justify-center p-8">
+<img class="wine-image h-full object-contain transition-transform duration-700 ease-out" data-alt="A clean, editorial-style photograph of a white wine bottle with a minimalist label. The bottle sits on a marble surface with soft natural light streaming in, creating long, elegant shadows. The color palette is composed of creamy whites, pale golds, and deep burgundy accents in the distance, portraying an atmosphere of freshness and luxury viticulture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgHBfB_FtFlw9ccdXJc5VtPG0XSNdTEeQ1LG4DPrEE2qjnm8Su1L5YtnKuihMEXk1REy37wUSHIe9i76X0cOWzxCxNS91eMH5-gFnujCsPsqYDTW99mYFLnoKSXVhWaFgBBDV6Zq4PZI05ceMvAgOFLl25Sym0rmPRz0QUaevlxbDt0oBi-tDlexibWPCiiAtjb9MTZd2mcQjWc_N6_KX9EKzyUct1BXulVnuhXZBd7LKfpRhe_5pVsKfPL-CkNjy614BXT7QDXh3m"/>
+<div class="absolute top-4 left-4">
+<span class="bg-secondary/10 text-secondary px-3 py-1 font-label-caps text-label-caps border border-secondary/20 backdrop-blur-sm">91 PTS</span>
+</div>
+</div>
+<div class="p-6">
+<p class="font-label-caps text-label-caps text-secondary mb-1">CAFAYATE, SALTA</p>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Torrontés Altura</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Bodega Colomé • Torrontés</p>
+<div class="flex items-center justify-between gap-4">
+<button class="flex-1 border border-primary text-primary py-2 px-4 font-button text-button hover:bg-primary hover:text-on-primary transition-all">Ver Detalles</button>
+<button class="p-2 text-primary hover:bg-primary/5 transition-colors" title="Request Sample">
+<span class="material-symbols-outlined" data-icon="experiment">experiment</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- B2B CTA Section -->
+<div class="mt-stack-lg bg-primary py-12 px-8 text-center text-on-primary">
+<h2 class="font-headline-md text-headline-md mb-4">Asesoramiento para Distribuidores</h2>
+<p class="font-body-lg text-body-lg mb-8 max-w-xl mx-auto opacity-90">Gestione muestras y catálogos personalizados para su negocio. Nuestro equipo comercial le brindará el soporte necesario para su porfolio.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-on-primary text-primary py-3 px-8 font-button text-button hover:bg-surface-container-high transition-all">Solicitar Muestras B2B</button>
+<button class="border border-on-primary/30 text-on-primary py-3 px-8 font-button text-button hover:bg-on-primary/10 transition-all">Descargar Fichas Técnicas</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline/10">
+<div class="flex flex-col md:flex-row justify-between items-center gap-stack-md py-stack-lg px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center md:text-left">
+<span class="font-headline-sm text-headline-sm text-primary">Mauricio Labenne</span>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-sm">© 2024 Mauricio Labenne Representaciones Comerciales. Excelencia en Viticultura Argentina.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">Aviso Legal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">Privacidad</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:underline decoration-secondary transition-all" href="#">Condiciones</a>
+<a class="font-label-caps text-label-caps text-primary font-bold hover:underline decoration-secondary transition-all" href="#">Contacto</a>
+</div>
+</div>
+</footer>
+<script>
+        // Subtle scroll behavior for the TopAppBar
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-sm');
+                header.classList.replace('bg-surface', 'bg-white/95');
+                header.classList.add('backdrop-blur-md');
+            } else {
+                header.classList.remove('shadow-sm');
+                header.classList.replace('bg-white/95', 'bg-surface');
+                header.classList.remove('backdrop-blur-md');
+            }
+        });
+
+        // Simple interaction for cards
+        document.querySelectorAll('.wine-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
         });
     </script>
 </body></html>
